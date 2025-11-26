@@ -7,10 +7,10 @@
 - Outlined the general project flow and overall goals. 
 - Prepared to assign feature responsibilities for the next meeting. 
 ## Blockers 
--None during the introduction stage. 
+- None during the introduction stage. 
 ## Next Steps 
--Assign individual sections to team members in the next meeting. 
--Begin creating component files and planning feature layout.
+- Assign individual sections to team members in the next meeting. 
+- Begin creating component files and planning feature layout.
 
 # Sprint 2 
 ## Meeting Progress 
