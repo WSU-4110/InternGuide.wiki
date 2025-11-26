@@ -1,22 +1,22 @@
-SCRUM MEETING 1 — Introduction Progress
+# SCRUM MEETING 1 — Introduction Progress
 - Introduced the InternGuide project idea and feature vision. 
 - Set up the GitHub repository and initial project structure. 
 - Ensured all members could run the project locally. 
 - Discussed project flow and planned main features. 
 - Prepared to assign responsibilities next meeting. 
-Team Members Present 
+## Team Members Present 
 - Nisa 
 - Abdul 
 - Eaman 
 - Kyle 
 - Malek 
-Blockers 
+## Blockers 
 - None at this stage. 
-Next Steps 
+## Next Steps 
 - Assign specific features to each team member. 
 
-SCRUM MEETING 2 — Feature Assignments 
-Progress
+# SCRUM MEETING 2 — Feature Assignments 
+## Progress
 - Assigned features to each member: 
 - Nisa – Overview Page 
 - Abdul – MindMap, Resume upload + backend suport 
@@ -37,7 +37,7 @@ Progress
 ## Next Steps 
 - Begin development for Sprint 2 tasks. 
 
-SCRUM MEETING 3 — Mid-Development Check-In  
+# SCRUM MEETING 3 — Mid-Development Check-In  
 ## Progress 
 - Continued development on all assigned features. 
 - Improved UI layouts and fixed early issues. 
@@ -56,7 +56,7 @@ SCRUM MEETING 3 — Mid-Development Check-In
 - Prepare features for integration during Sprint 4. 
 - Continue refining UI and functionality. 
 
-SCRUM MEETING 4 — Integration Prep 
+# SCRUM MEETING 4 — Integration Prep 
 ## Progress 
 - Completed majority of individual features. 
 - Polished styling for consistency across pages. 
@@ -74,7 +74,7 @@ SCRUM MEETING 4 — Integration Prep
 - Begin debugging ahead of final meeting. 
 
 
-SCRUM MEETING 5 — Final Wrap-Up 
+# SCRUM MEETING 5 — Final Wrap-Up 
 ## Progress 
 - Integrated all features into the main project. 
 - Completed final debugging and styling fixes. 
